@@ -20,6 +20,20 @@ export const User = new EntitySchema({
       length: 255,
       nullable: false,
     },
+    Nombre: {
+      type: "varchar",
+      length: 100,
+      nullable: true,
+    },
+    Apellido: {
+      type: "varchar",
+      length: 100,
+      nullable: true,
+    },
+    Rol: {
+      type: "text",
+      nullable: true,
+    },
     created_at: {
       type: "timestamp",
       createDate: true,
